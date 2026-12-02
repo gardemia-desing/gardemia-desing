@@ -11,7 +11,7 @@
 
 Working toward **100 merged pull requests** to qualify for the Claude for Open Source program — real fixes and docs in projects I don't own.
 
-**Progress: 0 / 100 merged PRs** — started December 2026
+**Progress: 1 / 100 merged PRs** — started December 2026
 
 ## 🛠️ What I contribute
 
@@ -20,8 +20,7 @@ Working toward **100 merged pull requests** to qualify for the Claude for Open S
 
 ## 🤝 Contributing to
 
-- *This list grows as my PRs get merged — check back soon.*
-
+- [tldr-pages/tldr](https://github.com/tldr-pages/tldr) - first merged contribution (PR #25756)
 ## 📫 Contact
 
 - gardemia.tejeda@alumnos.udg.mx
