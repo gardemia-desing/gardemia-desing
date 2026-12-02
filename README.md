@@ -4,9 +4,23 @@
 
 🔬 Clinical Research professional (CRC, on the path to CRA)
 🎓 Universidad de Guadalajara
-🌱 Learning in public — contributing to open source, one PR at a time
-🎯 Current goal: 100 merged pull requests
+🌱 Open-source contributor in progress — learning in public, one PR at a time
 🎶 Concert lover · 🎨 Face-paint artist on weekends
+
+## 🎯 My open-source goal
+
+Working toward **100 merged pull requests** to qualify for the Claude for Open Source program — real fixes and docs in projects I don't own.
+
+**Progress: 0 / 100 merged PRs** — started December 2026
+
+## 🛠️ What I contribute
+
+- 🐍 Python · 💛 JavaScript / TypeScript · 🌐 HTML / CSS
+- 📝 Documentation, bug fixes, and small features — starting with beginner-friendly issues
+
+## 🤝 Contributing to
+
+- *This list grows as my PRs get merged — check back soon.*
 
 ## 📫 Contact
 
