@@ -11,7 +11,7 @@
 
 Working toward **100 merged pull requests** — real fixes and docs in projects I don't own.
 
-**Progress: 8 / 100 merged PRs** — started December 2026
+**Progress: 11 / 100 merged PRs** — started December 2026
 
 ## 📊 Learning SAS
 
@@ -31,6 +31,9 @@ Day 1 of 36 of my clinical data plan: SAS OnDemand for Academics account set up,
 - [tonydzi/second-brain-starter-kit](https://github.com/tonydzi/second-brain-starter-kit) - PR #54
 - [up-for-grabs/up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net) - PR #6542
 - [permitzip/mutinybim](https://github.com/permitzip/mutinybim) - PR #726
+- [reillywalter/win-dev-doctor](https://github.com/reillywalter/win-dev-doctor) - PR #319
+- [achedon12/guestroll](https://github.com/achedon12/guestroll) - PR #78
+- [Shankaraa/mickey](https://github.com/Shankaraa/mickey) - PR #21
 
 ## 📫 Contact
 
