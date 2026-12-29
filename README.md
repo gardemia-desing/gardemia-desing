@@ -1,32 +1,9 @@
-## Hi, I'm Gardemia 👋
+### Blanca Gardemia Tejeda Ortega
 
-**Blanca Gardemia Tejeda Ortega** · Guadalajara, Mexico
+[![ORCID](https://img.shields.io/badge/-0009--0001--7319--8236-green?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-7319-8236) [![GitHub followers](https://img.shields.io/github/followers/gardemia-desing?style=social)](https://github.com/gardemia-desing?tab=followers)
 
-🔬 Clinical Data Quality Specialist (eCRF/EDC) working with clinical trial data
+Clinical Data Quality Specialist in Guadalajara, Mexico, working with eCRF/EDC data for clinical trials. I contribute to open-source tools for clinical data quality, documentation, and reporting.
 
-🎓 Universidad de Guadalajara
+Contributor to [pharmaverse](https://github.com/pharmaverse) (teal, teal.slice, teal.picks, formatters), [OHDSI/DataQualityDashboard](https://github.com/OHDSI/DataQualityDashboard), and [R Consortium pharma-skills](https://github.com/RConsortium/pharma-skills). Biologist, Universidad de Guadalajara.
 
-💻 Open-source contributor focused on clinical data tools, data quality, and documentation
-
-🎶 Concert lover · 🎨 Face-paint artist on weekends
-
-## 🛠️ What I contribute
-
-- 🐍 Python · 💛 JavaScript / TypeScript · 🌐 HTML / CSS · 📊 SAS (learning)
-- 📝 Documentation, bug fixes, tests, and small features
-
-## 🤝 Contributing to
-
-- RConsortium/pharma-skills
-- pharmaverse — teal, teal.slice, teal.picks, formatters
-- OHDSI/DataQualityDashboard
-- hannahro15/Musical-Match-Saga
-- tonydzi/second-brain-starter-kit
-
-## 📫 Contact
-
-- gardemia.tejeda@alumnos.udg.mx
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=gardemia-desing&show_icons=true)](https://github.com/gardemia-desing)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gardemia-desing&layout=compact)](https://github.com/gardemia-desing)
+✉️ [gardemia.tejeda@alumnos.udg.mx](mailto:gardemia.tejeda@alumnos.udg.mx)
